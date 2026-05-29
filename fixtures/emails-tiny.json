@@ -1,0 +1,26 @@
+[
+  {
+    "id": "e1",
+    "from": "sarah.chen@acme-corp.com",
+    "fromName": "Sarah Chen",
+    "subject": "prod is down — payment service returning 500s",
+    "body": "Hey, our payment service started throwing 500s about 10 minutes ago. Customers are seeing checkout failures. Can you take a look ASAP? I'm pulling in the on-call but wanted you in the loop since you shipped the last deploy.",
+    "receivedAt": "2026-05-28T08:15:00Z"
+  },
+  {
+    "id": "e2",
+    "from": "newsletter@medium-digest.com",
+    "fromName": "Medium Daily Digest",
+    "subject": "Top 10 AI articles you missed this week",
+    "body": "Your weekly digest from Medium. This week's most-read pieces on AI, machine learning, and engineering culture. Click any title to read on Medium.com. To unsubscribe, click here.",
+    "receivedAt": "2026-05-28T06:00:00Z"
+  },
+  {
+    "id": "e3",
+    "from": "raj@neuralforge.io",
+    "fromName": "Raj Patel",
+    "subject": "quick chat about your blog post?",
+    "body": "Hi — saw your post on agentic workflows last week and it really resonated. We're building something adjacent at NeuralForge and would love to compare notes. Open to a 20-min call next week? No agenda, just curious to swap ideas.",
+    "receivedAt": "2026-05-28T07:42:00Z"
+  }
+]

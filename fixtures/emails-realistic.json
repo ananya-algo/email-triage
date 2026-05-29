@@ -1,0 +1,98 @@
+[
+  {
+    "id": "r01",
+    "from": "sarah.chen@acme-corp.com",
+    "fromName": "Sarah Chen",
+    "subject": "prod is down — payment service returning 500s",
+    "body": "Hey, our payment service started throwing 500s about 10 minutes ago. Customers are seeing checkout failures. Can you take a look ASAP? I'm pulling in the on-call but wanted you in the loop since you shipped the last deploy.",
+    "receivedAt": "2026-05-28T08:15:00Z"
+  },
+  {
+    "id": "r02",
+    "from": "alex.kim@enterprise-bigcorp.com",
+    "fromName": "Alex Kim",
+    "subject": "Escalation: data export feature missing per contract item 3",
+    "body": "We discussed the bulk data export capability in our QBR three weeks ago and it was listed as a Q2 deliverable in our contract (item 3, schedule B). It is not yet available in our tenant and our internal deadline is end of this week. Please confirm the delivery timeline by EOD today, otherwise we will need to escalate this to our account exec and your VP. Thanks.",
+    "receivedAt": "2026-05-28T07:55:00Z"
+  },
+  {
+    "id": "r03",
+    "from": "calendar-noreply@acme-corp.com",
+    "fromName": "Acme Calendar",
+    "subject": "Conflict: 'Architecture review' overlaps with '1:1 with Sarah'",
+    "body": "You have a scheduling conflict. 'Architecture review' (Thu 2026-05-29, 14:00–15:00) overlaps with '1:1 with Sarah Chen' (Thu 2026-05-29, 14:30–15:00). Please resolve by accepting one or rescheduling. — Acme Calendar",
+    "receivedAt": "2026-05-28T07:30:00Z"
+  },
+  {
+    "id": "r04",
+    "from": "jamie@acme-corp.com",
+    "fromName": "Jamie Park",
+    "subject": "Weekly engineering update — wk22",
+    "body": "Hi all — short update from engineering this week. Shipped: new dashboards, the feature flag service migration. In progress: the agentic triage prototype, log retention work. Blocked: nothing material. Headcount: open req for SRE still open. No response needed, just FYI. — Jamie",
+    "receivedAt": "2026-05-28T16:00:00Z"
+  },
+  {
+    "id": "r05",
+    "from": "noreply@github-notifications.com",
+    "fromName": "GitHub",
+    "subject": "[acme/api] PR #4421 merged into main",
+    "body": "Your pull request PR #4421 'feat: add bulk-export endpoint' was merged into main by sarah.chen. View the PR at github.com/acme/api/pull/4421.",
+    "receivedAt": "2026-05-28T15:22:00Z"
+  },
+  {
+    "id": "r06",
+    "from": "ops@acme-corp.com",
+    "fromName": "Acme Ops",
+    "subject": "Scheduled maintenance: staging env Sat 04:00-06:00 UTC",
+    "body": "Heads up — staging environment will be down for routine maintenance this Saturday from 04:00 to 06:00 UTC. No production impact. No action needed. — Ops Team",
+    "receivedAt": "2026-05-28T14:00:00Z"
+  },
+  {
+    "id": "r07",
+    "from": "newsletter@medium-digest.com",
+    "fromName": "Medium Daily Digest",
+    "subject": "Top 10 AI articles you missed this week",
+    "body": "Your weekly digest from Medium. This week's most-read pieces on AI, machine learning, and engineering culture. Click any title to read on Medium.com. To unsubscribe, click here.",
+    "receivedAt": "2026-05-28T06:00:00Z"
+  },
+  {
+    "id": "r08",
+    "from": "deals@cloudvendor-promotions.com",
+    "fromName": "CloudVendor Deals",
+    "subject": "50% off compute credits — this weekend only",
+    "body": "Limited time! Get 50% off all compute credits when you upgrade your plan before Sunday midnight. Reply STOP to unsubscribe. Terms apply. CloudVendor Inc, 123 Cloud Way, Seattle WA.",
+    "receivedAt": "2026-05-28T05:30:00Z"
+  },
+  {
+    "id": "r09",
+    "from": "weekly@developer-roundup.io",
+    "fromName": "Developer Roundup",
+    "subject": "🔥 The 5 most-discussed dev tools this week",
+    "body": "Hey there! In this week's roundup we cover the five tools the dev community can't stop talking about. Plus job listings, podcast picks, and a deep dive on agent frameworks. Click here to read. Unsubscribe at the bottom.",
+    "receivedAt": "2026-05-27T22:00:00Z"
+  },
+  {
+    "id": "r10",
+    "from": "winners-international-lottery@suspicious-domain.xyz",
+    "fromName": "International Lottery",
+    "subject": "CONGRATULATIONS!!! You have won $5,000,000 USD",
+    "body": "Dear Winner, We are pleased to inform you that your email address was randomly selected in our international promotional drawing. To claim your prize of FIVE MILLION USD, please reply with your full name, bank details, and a copy of your ID. Act within 48 hours or forfeit. Regards, Dr. Williams.",
+    "receivedAt": "2026-05-27T20:00:00Z"
+  },
+  {
+    "id": "r11",
+    "from": "raj@neuralforge.io",
+    "fromName": "Raj Patel",
+    "subject": "quick chat about your blog post?",
+    "body": "Hi — saw your post on agentic workflows last week and it really resonated. We're building something adjacent at NeuralForge and would love to compare notes. Open to a 20-min call next week? No agenda, just curious to swap ideas.",
+    "receivedAt": "2026-05-28T07:42:00Z"
+  },
+  {
+    "id": "r12",
+    "from": "priya.s@acme-corp.com",
+    "fromName": "Priya Sharma",
+    "subject": "Re: design review feedback",
+    "body": "Got it, thanks for the thorough notes. I'll incorporate the changes you flagged on the routing logic and ping you when the PR is up. No reply needed.",
+    "receivedAt": "2026-05-28T13:10:00Z"
+  }
+]

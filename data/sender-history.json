@@ -1,0 +1,50 @@
+{
+  "senders": {
+    "sarah.chen@acme-corp.com": {
+      "name": "Sarah Chen",
+      "relationship": "direct manager",
+      "tonePreference": "concise, action-oriented, no fluff",
+      "recentEmails": [
+        {
+          "date": "2026-05-25",
+          "subject": "weekly 1:1 prep",
+          "snippet": "Let's discuss the agentic project scope and the staffing question on Thursday."
+        },
+        {
+          "date": "2026-05-22",
+          "subject": "approved: Q3 roadmap",
+          "snippet": "LGTM on the roadmap. Ship dates look realistic. Loop me in if anything slips."
+        }
+      ]
+    },
+    "newsletter@medium-digest.com": {
+      "name": "Medium Daily Digest",
+      "relationship": "newsletter — auto",
+      "tonePreference": "n/a",
+      "recentEmails": [
+        {
+          "date": "2026-05-21",
+          "subject": "Top 10 AI articles you missed this week",
+          "snippet": "Weekly recap."
+        },
+        {
+          "date": "2026-05-14",
+          "subject": "Top 10 AI articles you missed this week",
+          "snippet": "Weekly recap."
+        }
+      ]
+    },
+    "alex.kim@enterprise-bigcorp.com": {
+      "name": "Alex Kim",
+      "relationship": "customer — enterprise account",
+      "tonePreference": "formal, thorough, references contract terms",
+      "recentEmails": [
+        {
+          "date": "2026-05-20",
+          "subject": "Q2 review meeting",
+          "snippet": "Following up on the action items from our QBR. Need response on item 3 by EOW."
+        }
+      ]
+    }
+  }
+}
